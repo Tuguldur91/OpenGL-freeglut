@@ -1,0 +1,14 @@
+/build/
+*.o
+*.exe
+*.out
+*.d
+*.a
+*.so
+/.vscode/
+/.idea/
+/.cache/
+/compile_commands.json
+*.swp
+*.swo
+*~
